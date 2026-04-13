@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulário de Entrada - Gangue FiveM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <span class="skull">💀</span>
+      <h1 class="title">Ficha de Entrada</h1>
+      <p class="subtitle">FiveM — Rataiada — Gangue PVP · Preencha com atenção</p>
+    </div>
+
+    <div class="card">
+      <form id="gangForm">
+
+        <!-- SEÇÃO 1: IDENTIFICAÇÃO -->
+        <p class="section-title">01 · Identificação</p>
+
+        <div class="row">
+          <div class="form-group">
+            <label>Nick no jogo <span class="req">*</span></label>
+            <input type="text" name="nick" placeholder="Seu nick no FiveM" required />
+          </div>
+          <div class="form-group">
+            <label>Idade <span class="req">*</span></label>
+            <input type="number" name="idade" placeholder="Ex: 18" min="13" max="60" required />
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SEÇÃO 2: EXPERIÊNCIA -->
+        <p class="section-title">02 · Experiência no PVP</p>
+
+        <div class="form-group">
+          <label>Há quanto tempo joga FiveM PVP? <span class="req">*</span></label>
+          <select name="tempo_pvp" required>
+            <option value="" disabled selected>Selecione uma opção</option>
+            <option>Menos de 1 mês</option>
+            <option>1 a 3 meses</option>
+            <option>3 a 6 meses</option>
+            <option>6 meses a 1 ano</option>
+            <option>Mais de 1 ano</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Já foi de alguma gangue antes?</label>
+          <div class="radio-group">
+            <div class="radio-option">
+              <input type="radio" name="gang_antes" id="r1" value="Não" />
+              <label for="r1">❌ Não</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" name="gang_antes" id="r2" value="Sim" />
+              <label for="r2">✅ Sim</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Se sim, qual gangue e por que saiu?</label>
+          <textarea name="gang_historico" placeholder="Descreva brevemente (pule se não se aplica)..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Avalie seu nível de PVP <span class="req">*</span></label>
+          <div class="scale-group">
+            <div class="scale-item"><input type="radio" name="nivel_pvp" id="s1" value="1"/><label for="s1">1</label></div>
+            <div class="scale-item"><input type="radio" name="nivel_pvp" id="s2" value="2"/><label for="s2">2</label></div>
+            <div class="scale-item"><input type="radio" name="nivel_pvp" id="s3" value="3"/><label for="s3">3</label></div>
+            <div class="scale-item"><input type="radio" name="nivel_pvp" id="s4" value="4"/><label for="s4">4</label></div>
+            <div class="scale-item"><input type="radio" name="nivel_pvp" id="s5" value="5"/><label for="s5">5</label></div>
+            <div class="scale-item"><input type="radio" name="nivel_pvp" id="s6" value="6"/><label for="s6">6</label></div>
+            <div class="scale-item"><input type="radio" name="nivel_pvp" id="s7" value="7"/><label for="s7">7</label></div>
+            <div class="scale-item"><input type="radio" name="nivel_pvp" id="s8" value="8"/><label for="s8">8</label></div>
+            <div class="scale-item"><input type="radio" name="nivel_pvp" id="s9" value="9"/><label for="s9">9</label></div>
+            <div class="scale-item"><input type="radio" name="nivel_pvp" id="s10" value="10"/><label for="s10">10</label></div>
+          </div>
+          <div class="scale-labels">
+            <span>INICIANTE</span>
+            <span>LENDÁRIO</span>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SEÇÃO 3: DISPONIBILIDADE -->
+        <p class="section-title">03 · Disponibilidade</p>
+
+        <div class="form-group">
+          <label>Quantas horas por dia você joga? <span class="req">*</span></label>
+          <select name="horas_dia" required>
+            <option value="" disabled selected>Selecione</option>
+            <option>Menos de 1h</option>
+            <option>1 a 2h</option>
+            <option>2 a 4h</option>
+            <option>4 a 6h</option>
+            <option>Mais de 6h</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Quando costuma jogar?</label>
+          <div class="checkbox-group">
+            <label class="checkbox-item"><input type="checkbox" name="horario[]" value="Manhã (06h–12h)" /><span>🌅 Manhã (06h – 12h)</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="horario[]" value="Tarde (12h–18h)" /><span>☀️ Tarde (12h – 18h)</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="horario[]" value="Noite (18h–00h)" /><span>🌙 Noite (18h – 00h)</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="horario[]" value="Madrugada (00h–06h)" /><span>🌑 Madrugada (00h – 06h)</span></label>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SEÇÃO 4: SOBRE VOCÊ -->
+        <p class="section-title">04 · Sobre você</p>
+
+        <div class="form-group">
+          <label>Por que quer entrar na gangue? <span class="req">*</span></label>
+          <textarea name="motivo" placeholder="Nos conte sua motivação..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Quais são seus pontos fortes no PVP?</label>
+          <div class="checkbox-group">
+            <label class="checkbox-item"><input type="checkbox" name="pontos[]" value="Mira / Aim" /><span>🎯 Mira / Aim</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="pontos[]" value="Estratégia e leitura de jogo" /><span>🧠 Estratégia e leitura de jogo</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="pontos[]" value="Posicionamento e fuga" /><span>🛡️ Posicionamento e fuga</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="pontos[]" value="Comunicação em equipe" /><span>🗣️ Comunicação em equipe</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="pontos[]" value="Conhecimento de armas/scripts" /><span>🔫 Conhecimento de armas/scripts</span></label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Tem microfone?</label>
+          <div class="radio-group">
+            <div class="radio-option">
+              <input type="radio" name="microfone" id="m1" value="Sim" />
+              <label for="m1">🎤 Sim</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" name="microfone" id="m2" value="Não" />
+              <label for="m2">🔇 Não</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Algo mais que queira nos dizer?</label>
+          <textarea name="extra" placeholder="Informação extra, clipe de PVP, redes sociais..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit" id="btnEnviar">⚔️ Enviar Ficha</button>
+      </form>
+
+      <p class="footer-note">Sua ficha será analisada pelos líderes · Aguarde contato via Discord</p>
+    </div>
+  </div>
+
+  <!-- Modal de sucesso -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modalBox">
+      <div class="modal-icon" id="modalIcon">💀</div>
+      <h2 id="modalTitulo">Ficha Enviada!</h2>
+      <p id="modalMsg">Sua ficha foi recebida com sucesso.<br/>Aguarde o contato dos <strong style="color:#dc143c">líderes</strong> no seu Discord em breve.</p>
+      <button class="btn-close" onclick="document.getElementById('modalOverlay').classList.remove('show')">FECHAR</button>
+    </div>
+  </div>
+
+    <script>
+  document.getElementById('gangForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const btn = document.getElementById('btnEnviar');
+    btn.disabled = true;
+    btn.textContent = '⏳ Enviando...';
+
+    // Coleta todos os campos
+    const data = {
+      nick: document.querySelector('[name="nick"]').value,
+      idade: parseInt(document.querySelector('[name="idade"]').value),
+      tempo_pvp: document.querySelector('[name="tempo_pvp"]').value,
+      gang_antes: document.querySelector('input[name="gang_antes"]:checked')?.value || null,
+      gang_historico: document.querySelector('[name="gang_historico"]').value,
+      nivel_pvp: parseInt(document.querySelector('input[name="nivel_pvp"]:checked')?.value) || null,
+      horas_dia: document.querySelector('[name="horas_dia"]').value,
+      horario: Array.from(document.querySelectorAll('input[name="horario[]"]:checked')).map(el => el.value),
+      motivo: document.querySelector('[name="motivo"]').value,
+      pontos: Array.from(document.querySelectorAll('input[name="pontos[]"]:checked')).map(el => el.value),
+      microfone: document.querySelector('input[name="microfone"]:checked')?.value || null,
+      extra: document.querySelector('[name="extra"]').value,
+    };
+
+    fetch('http://localhost:3000/salvar', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    })
+    .then(res => res.json())
+    .then(data => {
+      const overlay = document.getElementById('modalOverlay');
+      const box     = document.getElementById('modalBox');
+      const icon    = document.getElementById('modalIcon');
+      const titulo  = document.getElementById('modalTitulo');
+      const msg     = document.getElementById('modalMsg');
+
+      if (data.status === 'sucesso') {
+        box.classList.remove('erro');
+        icon.textContent   = '💀';
+        titulo.textContent = 'Ficha Enviada!';
+        msg.innerHTML      = 'Sua ficha foi recebida com sucesso.<br/>Aguarde o contato dos <strong style="color:#dc143c">líderes</strong> no seu Discord em breve.';
+        overlay.classList.add('show');
+        document.getElementById('gangForm').reset();
+      } else {
+        box.classList.add('erro');
+        icon.textContent   = '⚠️';
+        titulo.textContent = 'Erro ao Enviar';
+        msg.textContent    = data.msg || 'Ocorreu um erro. Tente novamente.';
+        overlay.classList.add('show');
+      }
+    })
+    .catch(() => alert('Erro de conexão com o servidor.'))
+    .finally(() => {
+      btn.disabled = false;
+      btn.textContent = '⚔️ Enviar Ficha';
+    });
+  });
+</script>
